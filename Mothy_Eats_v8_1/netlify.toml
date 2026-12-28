@@ -1,12 +1,11 @@
 [build]
-  command = "npm run build"
-  publish = "."
-  functions = "netlify/functions"
+publish = "mothy_eats_v8_1"
+functions = "mothy_eats_v8_1/netlify/functions"
 
 [functions]
-  node_bundler = "esbuild"
+node_bundler = "esbuild"
 
 [[redirects]]
-  from = "/.netlify/functions/*"
-  to = "/.netlify/functions/:splat"
-  status = 200
+from = "/.netlify/functions/*"
+to = "/.netlify/functions/:splat"
+status = 200
